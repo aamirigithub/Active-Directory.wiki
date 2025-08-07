@@ -9,3 +9,41 @@ here are generally accepted best practices for auditing Active Directory:
 7. Regularly Review Audit Logs: Schedule periodic reviews of audit logs to detect patterns or anomalies.
 9. Monitor for Account Lockouts and Failed Logons: These can be indicators of brute-force attacks or misconfigurations.
 10. Automate Reports: Use scripts or commercial tools to automate the generation of audit reports and alerting.
+Category  : Privileged Access
+Check     : Domain Admins Membership
+Check     : Enterprise Admins Membership
+Check     : Schema Admins Membership
+Check     : Administrators Membership
+
+Category  : Account Hygiene
+Check     : Inactive Users detection (>90 days)
+
+Category  : Password Policy
+Check     : Password Age
+Check     : Non-expiry password identification
+Check     : Recently created accounts review
+Check     : service accounts analysis with SPN details
+Check     : disabled accounts in privileged groups
+
+Category: System Analysis
+Check: domain and forest information
+Check: password policy compliance
+Check: organizational units structure
+Check: computer accounts statistics
+Check: group policy objects analysis
+
+Category  : Replication
+Check     : Replication Status
+
+Category  : Group Policy
+Check     : GPO Passwords
+
+Category  : Authentication
+Check     : Kerberos Policy
+
+Category  : DNS
+Check     : DNS Health
+
+Category  : FSMO Roles
+Check     : Role Status
+
