@@ -1,49 +1,143 @@
-here are generally accepted best practices for auditing Active Directory:
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-1. Enable Auditing Policies: Turn on auditing within Active Directory for account logon events, object access, directory service access, and changes to AD objects.
-2. Monitor Privileged Accounts: Regularly audit the activities of users with elevated privileges (such as Domain Admins) to detect unauthorized or unusual actions.
-3. Review Group Memberships: Frequently check group memberships, especially for highly privileged groups, to prevent privilege escalation.
-4. Track Changes to AD Objects: Use tools to log changes to users, groups, OUs, and GPOs, including creation, deletion, and modification.
-5. Use Security Information and Event Management (SIEM): Integrate AD logs with a SIEM solution to correlate events, set alerts for suspicious activities, and retain logs for compliance.
-6. Implement Least Privilege: Grant users only the permissions they need and review those permissions regularly.
-7. Regularly Review Audit Logs: Schedule periodic reviews of audit logs to detect patterns or anomalies.
-9. Monitor for Account Lockouts and Failed Logons: These can be indicators of brute-force attacks or misconfigurations.
-10. Automate Reports: Use scripts or commercial tools to automate the generation of audit reports and alerting.
-Category  : Privileged Access
-Check     : Domain Admins Membership
-Check     : Enterprise Admins Membership
-Check     : Schema Admins Membership
-Check     : Administrators Membership
+<head>
 
-Category  : Account Hygiene
-Check     : Inactive Users detection (>90 days)
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
 
-Category  : Password Policy
-Check     : Password Age
-Check     : Non-expiry password identification
-Check     : Recently created accounts review
-Check     : service accounts analysis with SPN details
-Check     : disabled accounts in privileged groups
+<body lang=en-US style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
 
-Category: System Analysis
-Check: domain and forest information
-Check: password policy compliance
-Check: organizational units structure
-Check: computer accounts statistics
-Check: group policy objects analysis
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Privileged Access</span></p>
 
-Category  : Replication
-Check     : Replication Status
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Domain Admins Membership</p>
 
-Category  : Group Policy
-Check     : GPO Passwords
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Enterprise Admins Membership</p>
 
-Category  : Authentication
-Check     : Kerberos Policy
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Schema Admins Membership</p>
 
-Category  : DNS
-Check     : DNS Health
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Administrators Membership</p>
 
-Category  : FSMO Roles
-Check     : Role Status
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
 
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Account Hygiene</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Inactive Users detection (&gt;90 days)</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Password Policy</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Password Age</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Non-expiry password identification</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Recently created accounts review</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: service accounts analysis with SPN
+details</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: disabled accounts in privileged groups</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category: System Analysis</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check: domain and
+forest information</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check: password
+policy compliance</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check:
+organizational units structure</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check: computer
+accounts statistics</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check: group policy
+objects analysis</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Replication</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Replication Status</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Group Policy</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: GPO Passwords</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>:
+Authentication</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Kerberos Policy</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>: DNS</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: DNS Health</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
+style='font-weight:bold'>Category<span style='mso-spacerun:yes'>  </span>: FSMO
+Roles</span></p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>Check<span
+style='mso-spacerun:yes'>     </span>: Role Status</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
+
+<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>ON SCRIPT</p>
+
+<div style='direction:ltr'>
+
+
+Current Features | New Features
+-- | --
+AD         Infrastructure Analysis           Analyze OU          structure and protection                  User Account         Analysis           Account status          breakdown      Password never expires      Old passwords          Account Hygiene Audit           Inactive Users          (>90 days)      Recently Created Accounts          (last 7 days)          Password Policy Audit           Password Age          and Complexity      Non-expiring Passwords      Service Accounts with          SPNs          Privileged Access Review           Check for          service accounts in privileged groups          System Analysis           Domain and          Forest Information      OU Structure Analysis      Computer Accounts      GPO Analysis          Group and Permission         Analysis           Nested group          analysis      Orphaned groups (no          members)      Permission inheritance          analysis          Security Configuration         Assessment           GPO security          analysis      Domain controller          security      Trust relationships      Authentication protocols          Compliance and Risk         Assessment           Password          policy compliance      Account lockout policy | Domain   Information     Organizational Units Structure     DNS Health Check     FSMO Roles Check   Kerberos   Audit     Inactive User Accounts     Users with Non-Expiring Passwords     Disabled Accounts in Privileged Groups     Computer Accounts Analysis     Group Policy Objects     Security Event Analysis (if available)   Replication Health   Check        GPO Audit
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
